@@ -1,0 +1,262 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    transition: background-color 0.5s, color 0.5s;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: rgb(128, 92, 101);
+    color: white;
+    padding: 15px;
+    text-align: center;
+    }
+    
+
+ main {
+        height:1200px;
+        flex: 1;
+        padding: 48px 38px;
+    }
+
+
+body.claro {
+    background-color: #f2f2f2;
+    color: #0a0707ec;
+}
+
+body.escuro {
+    background-color: #0a0707ec;
+    color: #5a4747;
+}
+
+
+h1 {
+    transition: color 0.4s;
+}
+
+button {
+    background-color: rgb(128, 92, 101);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s;
+    margin-top: 8px;
+    margin-bottom: 35px;
+}
+
+button:hover {
+    background-color: rgb(128, 92, 101);
+}
+
+#sobre-mim {
+    margin-top: 100px;
+    background-color:  rgb(228, 203, 209);
+    width: 60%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 40px;
+}
+
+
+#titulo-sobre-mim {
+    font-size: 28px;
+    margin-bottom: 16px;
+    border-bottom: 2px solid rgb(228, 203, 209);
+    margin-bottom: 25px;
+}
+
+.texto-sobre-mim {
+    font-size: 18px;
+} 
+
+img {
+    border-radius: 15px;
+    width: 160px;
+    margin-bottom: 20px ;
+}
+
+
+#minhas-habilidades {
+    background-color: rgb(228, 203, 209);
+    width: 60%;
+    margin-bottom: 16px;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 40px;
+    align-items: center;
+}
+
+#titulo-minhas-habilidades {
+    font-size: 28px;
+    margin-bottom: 35px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    gap: 16px;
+}
+
+li {
+    background-color: rgb(128, 92, 101);
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 16px;
+    min-width: 245px;
+    color: aliceblue;
+}
+
+li:hover {
+    background-color:rgb(128, 92, 101);
+    transform: translate(5px);
+    transition: all 0.3 ease;
+}
+
+#contato {
+    background-color:  rgb(228, 203, 209);
+    width: 60%;
+    margin: 0 auto;
+    padding: 30px;
+    border-radius: 25px;
+    margin-bottom: 40px;
+}
+
+#contato h3 {
+    margin-bottom: 8px;
+    font-size: 30px;
+    text-align: center;
+}
+
+#contato p {
+    font-size: 18px;
+    text-align: center;
+}
+
+#contato a {
+    color: rgb(128, 92, 101) ;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 0.5rem 1rem;
+    margin: 0 0.5rem;
+    border: 2px solid rgb(128, 92, 101);
+    border-radius: 17px;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+#contato a:hover{
+    background-color: rgb(128, 92, 101);
+    color: aliceblue;
+    transform: translateY(-2px);
+}
+
+footer {
+    background-color: rgb(128, 92, 101);
+    color: white;
+    text-align: center;
+    padding: 2rem;
+    width: 100%;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 1rem;
+}
+
+/* ========= Responsividade ========= */
+
+/* Tablets (até 1024px) */
+@media (max-width: 1024px) {
+    main {
+        padding: 30px 20px;
+    }
+
+    #sobre-mim, #minhas-habilidades, #contato {
+        width: 80%;
+    }
+
+    ul {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    li {
+        min-width: 180px;
+    }
+}
+
+/* Celulares (até 768px) */
+@media (max-width: 768px) {
+    header {
+        font-size: 1rem;
+        padding: 12px;
+    }
+
+    #sobre-mim, #minhas-habilidades, #contato {
+        width: 90%;
+        padding: 20px;
+    }
+
+    h1, h2, h3 {
+        font-size: 1.5rem;
+    }
+
+    .texto-sobre-mim {
+        font-size: 16px;
+    }
+
+    ul {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    li {
+        width: 100%;
+        font-size: 15px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    img {
+        width: 120px;
+    }
+}
+
+/* Smartphones pequenos (até 480px) */
+@media (max-width: 480px) {
+    header {
+        font-size: 0.9rem;
+        padding: 10px;
+    }
+
+    #sobre-mim, #minhas-habilidades, #contato {
+        width: 95%;
+        padding: 15px;
+    }
+
+    #titulo-sobre-mim, #titulo-minhas-habilidades {
+        font-size: 22px;
+    }
+
+    li {
+        font-size: 14px;
+        padding: 10px;
+    }
+
+    footer {
+        font-size: 0.9rem;
+        padding: 1.5rem;
+    }
+}
